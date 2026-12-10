@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PANTlarpONES</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--Encabezado de la pagina-->
+    <header class="Encabezado">
+        <div class="contenedor-menu"><!--Menu de inicio de la pagina-->
+           <a href="#logo" class="logo"><img src="img/logo.svg" alt=""></a><!--Poner el link de la imagen del logo de la pagina-->
+           
+           <nav class="barraDeNavegacion"><!--deberian salir en lista horizontal las opciones -->
+            <ul>
+              <li><a href="index.html">Inicio</a></li>
+              <li><a href="productos.html">Productos</a></li>
+              <li><a href="#servicios">servicios</a></li>
+              <li><a href="#contactos">Contactos</a></li>
+            </ul>
+           </nav>
+           <div class="redesSociales">
+            <a href="#instagram"><img src="img/Instagram.jpg" alt="instagram">
+            <a href="#whatsApp"><img src="img/whatsapp.jpg" alt="WhatsApp">
+            <a href="#Facebook"><img src="img/facebook.jpg" alt="Facebook">
+            <a href="#X"><img src="img/twitter.jpg" alt="X(Twitter)">
+           </div>
+        </div>
+        
+        <div class="contenedorEncabezado">
+            <div class="encabezado.txt">
+                <h1>PANT𝖑𝖆𝖗𝖕ONES</h1>
+                <p>
+                    De arriba bien, de abajo perfecto.
+                </p>
+                <a href="productos.html" class="btn1">VER PANTALONES</a>
+            </div>
+            <div class="CarruselDePantalones">
+                <img src="img/casrrusel.svg" alt="imagenCarrusel">
+            </div>
+        </div>
+    </header>
+
+    <main class="sobreNosotros"><!--Seccion de información sobre la "empresa" y aspiraciones-->
+        <div class="txtMain">
+            <h2>Sobre nosotros</h2>
+            <h3>Nuestra meta</h3>
+            <p>Llevar la moda al siguiente nivel con nuestros pantalones de calidad. Con la facilidad de comprar en línea y la opción de recoger en tienda, ofrecemos una experiencia de compra conveniente y satisfactoria para nuestros clientes.</p>
+            <h3>Sucursal</h3>
+            <p>Av. C Niños Héroes, Zona Centro, 22000 Tijuana, B.C.</p>
+        </div>
+        <div class="imgMain">
+            <img class="main1" src="img/logo.svg" alt="imagen del logo ">
+            <img class="main2" src="img/pinMap.png" alt="imagen de direccion">
+        </div>
+
+    </main>
+
+    <section id="contactos" class="contactos"> <!-- Seccion donde se verán las opciones de contacto(mediante redes, correo o numero telefonico)-->
+      <div class="ContenedorContactos">
+        <h2>CONTACTOS</h2>
+        <img src="img/Instagram.jpg" alt="instagram"></a>
+        <img src="img/whatsapp.jpg" alt="WhatsApp"></a>
+        <img src="img/facebook.jpg" alt="Facebook"></a>
+        <img src="img/twitter.jpg" alt="X(Twitter)"></a>
+        <p>pantLARPones@gmail.com</p>
+        <p>(+52) 664 289-6458</p>
+      </div>
+    </section>
+    
+    <footer id="servicios" class="servicios">
+        <div class="contenedorServicios">
+            <div class="txtServicios">
+                <h1>Soporte y ayuda</h1>
+                <p>Manda tu solicitud.</p>
+                <form action="https://formsubmit.co/pantLARPones@gmail.com" method="POST">
+                    <!-- Configuración oculta de FormSubmit-->
+                  <input type="hidden" name="_subject" value="Nueva solicitud de soporte">
+                  <input type="hidden" name="_template" value="table">
+
+                   <!-- Datos del usuario -->
+                  <input class="campo" type="text" name="Nombre" placeholder="Tu nombre" required>
+                  <input class="campo" type="email" name="Email" placeholder="Tu correo electrónico" required>
+
+                    <!-- Tipo de problema (menú desplegable) -->
+                  <select class="campo" name="Motivo" required>
+                    <option value="" disabled selected>Selecciona el tipo de problema...</option>
+                    <option value="Problema técnico">Entrega con daños</option>
+                    <option value="Duda sobre cuenta">Duda sobre mi cuenta</option>
+                    <option value="Facturación">Pagos o facturación</option>
+                    <option value="Otro">Otro motivo</option>
+                  </select>
+                    <!-- Descripción detallada -->
+                  <textarea class="campo" name="Mensaje" rows="5" placeholder="Describe detalladamente en qué podemos ayudarte..." required></textarea>
+
+                 <!-- Botón de envío -->
+                  <input class="btn2" type="submit" value="Solicitar ayuda">
+                </form>
+            </div>
+        </div>
+    </footer> 

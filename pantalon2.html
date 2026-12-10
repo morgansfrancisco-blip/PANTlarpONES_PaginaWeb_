@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pantalón Relaxed - Detalles</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="contenedor-detalle">
+        <!-- Enlace para regresar al catálogo -->
+        <a href="productos.html" class="btn-volver">← Volver al catálogo</a>
+        <div class="producto-grid">
+            <!-- Columna izquierda: Imagen principal -->
+            <div class="columna-imagen">
+                <img src="img/relaxed.jpg" alt="Pantalón Relaxed">
+            </div>
+            <!-- Columna derecha: Información detallada -->
+            <div class="columna-derecha">
+                <span class="categoria">DENIM • DROP 26</span>
+                <h1>Pantalón Relaxed</h1>
+                <div class="precio-detalle">$300 MXN</div>
+                <p class="descripcion-larga">
+                    Corte relajado de silueta versátil confeccionado en mezclilla suave de alto gramaje.
+                    Ofrece un ajuste cómodo en la cadera y el muslo con caída recta hacia el tobillo para máxima
+                    libertad de movimiento y un estilo casual cotidiano.
+                </p>
+                <!-- Selector visual de tallas -->
+                <div class="selector-tallas">
+                    <h3>Tallas disponibles:</h3>
+                    <div class="opciones-talla">
+                        <button type="button" class="talla">28</button>
+                        <button type="button" class="talla">30</button>
+                        <button type="button" class="talla">32</button>
+                        <button type="button" class="talla agotada" disabled>34</button>
+                    </div>
+                </div>
+                <!-- Lista de características de la prenda -->
+                <div class="lista-especificaciones">
+                    <h3>Detalles de la prenda:</h3>
+                    <ul>
+                        <li><strong>Material:</strong> 100% Algodón (Mezclilla de 12.5 oz de tacto suave).</li>
+                        <li><strong>Corte (Fit):</strong> Relaxed / Pierna recta relajada de tiro medio.</li>
+                        <li><strong>Color:</strong> Azul medio lavado con costuras en contraste.</li>
+                        <li><strong>Bolsillos:</strong> Diseño clásico de 5 bolsillos reforzados.</li>
+                        <li><strong>Cuidados:</strong> Lavar a máquina con agua fría al revés; no usar secadora.</li>
+                    </ul>
+                </div>
+                <!-- Botón de acción -->
+                <div class="acciones">
+                    <a href="soporte.html" class="btn-principal">Consultar disponibilidad / Pedir</a>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script>
+        document.querySelectorAll('.talla:not(.agotada)').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.talla').forEach(t => t.classList.remove('activa'));
+                btn.classList.add('activa');
+            });
+        });
+    </script>
+</body>
+</html>
